@@ -26,4 +26,4 @@ Simply open `SpaceTriumph.htm` in any modern web browser to start playing!
 Built with vanilla HTML5, CSS3, and JavaScript Canvas API. No external libraries or large assets required—everything is procedurally drawn or synthesized!
 
 ---
-*Created by [Your Name/Handle]*
+*Created by [Ritik Raj/RiQ97]*
